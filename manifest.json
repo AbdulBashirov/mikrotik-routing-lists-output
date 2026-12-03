@@ -1,15 +1,15 @@
 {
   "force_vpn": {
-    "address_count": 3709177,
-    "cidr_count": 2316,
-    "rsc_sha256": "8ab38381ade4b0c4f3f1a679b5b93f0e4a7e723e389edee33e8a1fabc9a42ad4",
-    "txt_sha256": "4275a531a13f17ce939d08f99c7b966dc95c94acd3c4221f7a01119090419cf6"
+    "address_count": 3709434,
+    "cidr_count": 2318,
+    "rsc_sha256": "92fdc0bf4bebe72eccae135169dcedae9fe28d4ec36daaead147b042f6c62e9e",
+    "txt_sha256": "f1a932a5df25bed4837a7c88257b1695f74e1ba5804bae4247362767a72430d2"
   },
   "ru_direct": {
-    "address_count": 45429245,
-    "cidr_count": 17217,
-    "rsc_sha256": "c56dea244b5e31e1726b7ff6c0d5c5c74dd33b2be514ad109d157fc74eb2150c",
-    "txt_sha256": "cdded23cd32d071cbd9b38fc5696fa50cfaf2efb04f2a02f8a06115ee3d4d013"
+    "address_count": 45444064,
+    "cidr_count": 17339,
+    "rsc_sha256": "63248240c2d65e67e361c2936c5e35f1ffd6ffedcad5aa19e0ef2e478c3dc272",
+    "txt_sha256": "7ab6a6dd80b1e30ae8f0fd167cb8d585e9ca8a9dbfebab8dd5546cc7e85aa492"
   },
   "schema_version": 1
 }
