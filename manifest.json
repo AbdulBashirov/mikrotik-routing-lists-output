@@ -1,9 +1,9 @@
 {
   "force_vpn": {
-    "address_count": 3721980,
-    "cidr_count": 2323,
-    "rsc_sha256": "740b9088673f3ef9de91612693b81b21bb3ee4fa048a9e9519ebb461f402ee1b",
-    "txt_sha256": "60d76fde5fa988d0edb7f5408af4469e100a669cab418db5da4c4a357b2e35bb"
+    "address_count": 3721981,
+    "cidr_count": 2324,
+    "rsc_sha256": "2ea44c12925da549bb80cc15ad09da1d3a00782c245b840540b857d9405a5f07",
+    "txt_sha256": "e8a36d346f5ed58cfc7294f112350272fba23ae4c2ac81985b1062d4b306d5ec"
   },
   "ru_direct": {
     "address_count": 45478371,
