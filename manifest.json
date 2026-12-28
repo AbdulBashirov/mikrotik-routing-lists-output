@@ -6,10 +6,10 @@
     "txt_sha256": "1c751dcbf537e849e98abd7991d898a196cc61b392f024276b4c4246975f90d0"
   },
   "ru_direct": {
-    "address_count": 45530078,
-    "cidr_count": 17520,
-    "rsc_sha256": "93c969fecd5d948dc137921f5dcadc8a154dc81ff27956a2c1f3f3b58167e903",
-    "txt_sha256": "e26662d6489d1664d609383db242bd504611d51b89798e263693f4d6ae2f65bd"
+    "address_count": 45541848,
+    "cidr_count": 17542,
+    "rsc_sha256": "54136cd57fe2c43668dfa5eb2210cd7f3160b1490e5de42935648aedc66debfa",
+    "txt_sha256": "20d92608658ae0ac86059e7657048e026a4221541065d487eb899f5812bae5fb"
   },
   "schema_version": 1
 }
