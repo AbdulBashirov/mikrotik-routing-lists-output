@@ -7,11 +7,11 @@
     "txt_sha512": "275ea4f6e3ff4c77c21f46a4a7e3c5d6fe0c883fe17bebcd014fd6b33ad11ef061e24da67ad09444600ac40d0c9485763470856ae34b4946e32a4b045fa2bf5b"
   },
   "ru_direct": {
-    "address_count": 45556943,
-    "cidr_count": 17500,
-    "rsc_sha256": "67f6b29dbe204de124d3a03f22552bc25e4dd2581362117b02160ad74cdfa6d6",
-    "txt_sha256": "6e24bf6d88395cccaf7c99dd95fd0f60fecd6afebc2fa739d50eb54c9275dbab",
-    "txt_sha512": "37b840244e220e38179b8ba58a80c05b76cf91cf8ab09ca525db3a6bae0fdaa4de0d44ecae7a92f20e0037d7e6abbed2b360312176e1458ccb0f1dd43ad0d9e6"
+    "address_count": 45514213,
+    "cidr_count": 17322,
+    "rsc_sha256": "c8ad9aee341c04b65caa8019ebea6e70e7a202c8a8fb2c6a75e6272aff4b6807",
+    "txt_sha256": "b68c46428f0e0487763cb54292d4c5412fcd69ce11581e32a44797a2cd557d54",
+    "txt_sha512": "63e59f79fd4bf92325b8076819ba449e9ee5caead1fee74cd920a587e42f5ddfe05ac6a962476cbf5ec53511c58ebc1716208ab06123869e9f07e6c34cfc54ff"
   },
   "schema_version": 1
 }
