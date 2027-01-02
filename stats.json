@@ -11,29 +11,29 @@
       "etag": "\"c7d7885478c3a44562b0044c\"",
       "input_lines": 8708,
       "ipv4_entries": 8708,
-      "jaccard_percent": 93.863347,
+      "jaccard_percent": 93.863349,
       "last_modified": "Fri, 01 Jan 2027 05:58:58 GMT",
       "only_comparison_address_count": 1349437,
-      "only_generated_address_count": 1527238,
+      "only_generated_address_count": 1527237,
       "sha256": "c7d7885478c3a44562b0044c41f1ba72ad99697ff7f7a36d2da1ab91c2a93d63",
       "skipped_ipv6": 0,
       "url": "https://www.ipdeny.com/ipblocks/data/aggregated/ru-aggregated.zone"
     },
     "jinndi_ru_direct": {
-      "address_count": 45525546,
-      "bytes": 424717,
-      "cidr_count": 26171,
-      "collapsed_cidr_count": 26171,
-      "common_address_count": 45525546,
+      "address_count": 45324124,
+      "bytes": 302590,
+      "cidr_count": 18967,
+      "collapsed_cidr_count": 18967,
+      "common_address_count": 45324124,
       "description": "Готовый чистый RU-список для сравнения",
-      "etag": "\"74e3d5243c1a023e5dfdea79ed8ac6b8c1c074fc779bafb8da8bc1414f38e194\"",
-      "input_lines": 26171,
-      "ipv4_entries": 26171,
-      "jaccard_percent": 99.995715,
+      "etag": "\"e1a951d2739032787300822f16f017c5036bd5d743cd54f4272c397f43cba24d\"",
+      "input_lines": 18967,
+      "ipv4_entries": 18967,
+      "jaccard_percent": 99.553299,
       "last_modified": null,
       "only_comparison_address_count": 0,
-      "only_generated_address_count": 1951,
-      "sha256": "79fbbb16e819bc1950b7750e4822e6e684bd688c4267047a650f1044c9de589a",
+      "only_generated_address_count": 203372,
+      "sha256": "5c477e33ff136f358ce9bae9a78f5dc37877cc4e4b9fd6b01a325be5b2356a20",
       "skipped_ipv6": 0,
       "url": "https://raw.githubusercontent.com/jinndi/geoip-ru-ipset/main/data/ru-no-blocked.txt"
     }
@@ -75,19 +75,19 @@
     },
     "refilter_ipsum": {
       "bytes": 471886,
-      "cidr_count_after": 17414,
+      "cidr_count_after": 17413,
       "cidr_count_before": 14935,
-      "collapsed_cidr_count": 25277,
+      "collapsed_cidr_count": 25241,
       "description": "IP-список Re-filter",
-      "etag": "\"0x8DF4ACCD7E60589\"",
-      "input_lines": 27546,
-      "ipv4_entries": 27546,
-      "last_modified": "Wed, 25 Nov 2026 08:19:36 GMT",
+      "etag": "\"0x8DF681DB3FFEC14\"",
+      "input_lines": 27539,
+      "ipv4_entries": 27539,
+      "last_modified": "Fri, 01 Jan 2027 15:41:29 GMT",
       "ru_intersection_address_count": 1819,
       "ru_intersection_cidr_count": 1393,
-      "sha256": "5812c97fd18e82e9df9ed259f3204d02542ede8d7db3467895f665451f550eab",
+      "sha256": "adfdcb372b5a93d3d18729dc4211bc8291549cc3f919a69983382852bbd73a34",
       "skipped_ipv6": 0,
-      "unique_removed_address_count": 991,
+      "unique_removed_address_count": 992,
       "url": "https://github.com/1andrevich/Re-filter-lists/releases/latest/download/ipsum.lst"
     }
   },
@@ -187,9 +187,9 @@
     "cidr_count": 13232
   },
   "ru_direct": {
-    "address_count": 45527497,
-    "cidr_count": 17414,
-    "removed_address_count": 405607
+    "address_count": 45527496,
+    "cidr_count": 17413,
+    "removed_address_count": 405608
   },
   "ru_sources": {
     "loyalsoldier_ru": {
